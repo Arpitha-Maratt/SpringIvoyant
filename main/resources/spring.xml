@@ -1,0 +1,39 @@
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+
+    <bean id="dev" class="com.arpitha.Dev">
+<!--        <property name="laptop" ref="laptop1">-->
+<!--    </property>-->
+        <constructor-arg ref="laptop1"></constructor-arg>
+
+<!--        <property name="age" value="12"></property>-->
+<!--        <constructor-arg value="14"/>-->
+
+
+    </bean>
+
+
+<!--    <bean id="dev1" class="com.arpitha.Dev">-->
+<!--        &lt;!&ndash;        <property name="age" value="12"></property>&ndash;&gt;-->
+<!--        <constructor-arg index="0" value="14"/>-->
+<!--        <constructor-arg index="1" value="153286"/>-->
+<!--    </bean>-->
+
+
+
+
+    <bean id="laptop1"  class ="com.arpitha.Laptop">
+    </bean>
+    <bean id="laptop2" class ="com.arpitha.Laptop">
+    </bean>
+
+</beans>
+
+

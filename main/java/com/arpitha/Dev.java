@@ -11,6 +11,16 @@ private Laptop laptop;
       System.out.println("The Dev constructor");
   }
 
+  /*@PostConstruct
+  public void init(){
+      System.out.println("Post construct");
+  }*/
+
+    /*@PreDestroy
+    public void destro(){
+    System.out.println("Pre destroy");
+     */
+
     @Override
     public void afterPropertiesSet() throws Exception {
         System.out.println("After properties set");
